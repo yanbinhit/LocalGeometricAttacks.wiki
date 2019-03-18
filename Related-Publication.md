@@ -1,0 +1,4 @@
+Please cite the following papers if you find the code useful in your research. 
+1. Bin Yan, Xiao-Feng Liu, and Hong-Mei Yang. Structure Compliant Local Warping of Images with Applications to Watermarking Attack, Multimedia Tools and Applications, Nov. 2016, Vol.75, No. 21, pp. 13451-13479. 
+2. Cui Xin, Bin Yan, Jia Xia, Wang Ya-fei. QIM digital watermarking based on LDPC code and message passing under scaling attacks [J]. Journal of Measurement Science and Instrumentation, Vol.5, No. 1, Mar. 2014, 37-40.
+3. Bin Yan, Yin-Jing Guo and Xiao-Feng Liu. Condition for Energy Efficient Watermarking without WSS Assumption. Multimedia Tools and Applications, July, 2014, Vol.71, No.3, pp. 1499-1528
