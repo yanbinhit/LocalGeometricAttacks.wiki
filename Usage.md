@@ -6,4 +6,4 @@
 * **Images** contains all the testing images.
 * **Metrics** contains the Gabor metric for geometric distortion. 
 
-You may please excute **RunMeFirst** to add all directoies to the Matlab searching path. The please try "WatermarkingWithAttacksTest.m" in directory **BatchTest**.
+You may please excute **RunMeFirst** to add all directoies to the Matlab searching path. Then please try "WatermarkingWithAttacksTest.m" in directory **BatchTest**.
